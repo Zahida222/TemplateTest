@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="author" content="">
+<meta name="description" content="">
+<meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>:: Escort Documentation ::</title>
+
+<link href="css/font-awesome.min.css" rel="stylesheet">
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="css/main.css" rel="stylesheet">
+<link rel="icon" href="img/favicon.png">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css?family=Nunito:300,400,600,700,800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<div id="wrapper"> 
+  <div id="sidebar-wrapper">
+    <ul class="sidebar-nav">
+      <li class="sidebar-brand"><a href="index.html"><img src="img/logo-light.png"></a></li>      
+      <li><a href="#Overview">Page Overview</a></li>
+      <li><a href="#Css_Structure">CSS Structure</a></li>
+      <li><a href="#Html_Structure">HTML Structure</a></li>
+	  <li><a href="#Magnific_Popup">Modal Popup</a></li>
+	  <li><a href="#Footer_Structure">Footer Structure</a></li>  	
+      <li><a href="#JScript">Javascript Intialization</a></li>
+      <li><a href="#Source_Credits">Source Credits</a></li>      
+    </ul>
+    <div class="copy-rights"><span>Copyright © 2021 All Rights Reserved.</div>
+  </div>
+  
+  <div id="page-content-wrapper">
+    <div class="content-header"> <a id="menu-toggle" href="#" class="btn btn-default"> <span class="fa fa-bars"></span> </a></div>
+    <div class="page-content inset">      
+		<div class="col-md-12">
+		  <h3>Escort Documentation</h3>		  
+		  <p class="page_description">
+			Thank you for your purchase! If you have any questions feel free to ask me through comment section on ThemeForest.<br>
+			For questions on basic HTML, JavaScript or CSS editing - please give your question a quick Google or visit W3Schools as theme issues get top priority. You will need some knowledge of HTML/CSS to edit this theme.
+		  </p><br>            
+		</div>              
+      
+      <div class="col-md-12" id="Overview">
+        <div class="margin-bottom-60">
+          <h3>Page Head :-</h3>
+          <p>Page head contains Title, Metadata, Favicon and CSS.</p><br>
+          <pre>
+&lt;head&gt;
+&lt;meta name="<span style='color: #e6033c;'>author</span>" content=""&gt;
+&lt;meta name="<span style='color: #e6033c;'>description</span>" content=""&gt;
+&lt;meta http-equiv="<span style='color: #e6033c;'>Content-Type</span>" content="text/html;charset=UTF-8"/&gt;
+&lt;meta name="<span style='color: #e6033c;'>viewport</span>" content="width=device-width, initial-scale=1.0"&gt;
+&lt;title&gt;:: <span style='color: #e6033c;'>Escort - Job Portal HTML Template</span> ::&lt;/title&gt;
+
+&lt;!-- Favicon Icon --&gt;
+&lt;link rel="shortcut icon" href="<span style='color: #e6033c;'>assets/img/favicon.png</span>" /&gt;
+
+&lt;!-- CSS --&gt;
+&lt;link rel="stylesheet" href="<span style='color: #e6033c;'>assets/plugins/bootstrap/css/bootstrap.min.css</span>"&gt;
+&lt;link rel="stylesheet" href="<span style='color: #e6033c;'>assets/plugins/bootstrap/css/bootstrap-select.min.css</span>"&gt;
+&lt;link href="<span style='color: #e6033c;'>assets/plugins/icons/css/icons.css</span>" rel="stylesheet"&gt;
+&lt;link href="<span style='color: #e6033c;'>assets/plugins/animate/animate.css</span>" rel="stylesheet"&gt;
+&lt;link href="<span style='color: #e6033c;'>assets/plugins/bootstrap/css/bootsnav.css</span>" rel="stylesheet"&gt;
+&lt;link rel="stylesheet" href="<span style='color: #e6033c;'>assets/plugins/nice-select/css/nice-select.css</span>"&gt;
+&lt;link href="<span style='color: #e6033c;'>assets/plugins/aos-master/aos.css</span>" rel="stylesheet"&gt;
+&lt;link href="<span style='color: #e6033c;'>assets/css/style.css</span>" rel="stylesheet"&gt;
+&lt;link href="<span style='color: #e6033c;'>assets/css/responsive.css</span>" rel="stylesheet"&gt;
+&lt;!-- Google Fonts --&gt;
+&lt;link href="<span style='color: #e6033c;'>https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700&display=swap</span>" rel="stylesheet"&gt; 
+&lt;link href="<span style='color: #e6033c;'>https://fonts.googleapis.com/css?family=Poppins:300,400,500,600&display=swap</span>" rel="stylesheet"&gt; 
+&lt;/head&gt;</pre>
+        </div>
+      </div>       
+      
+<div class="col-md-12" id="Css_Structure">
+<div class="margin-bottom-60">
+  <h3>CSS Structure :-</h3>          
+  <p>You can change it to your <code>style.css</code> / <code>style.css</code> file favorite theme.</p><br>
+  <pre>
+&lt;link rel=<span style='color:#e6033c;'>"stylesheet"</span> href=<span style=' color: #e6033c;'>"assets/css/style.css"</span> type="text/css"&gt;  
+</pre>
+</div>
+</div>
+      
+<div class="col-md-12" id="Html_Structure">
+<div class="margin-bottom-60">
+<h3>HTML Structure :-</h3>
+<p>Escort Job Portal is based on Bootstrap Grid that can help you rapidly develop sites that look beautiful at any size, be it a 17" laptop screen or an iPhone.<br><br>
+   The syntax is simple and it's effective cross browser, but the awesome part is that it also has the flexibility to go mobile like a champ. You can really easily customize all part of site or build new.</p><br>
+<pre>
+&lt;div class="utf_main_banner_area" style="background-image:url(assets/img/slider_bg.jpg);" data-overlay="8"&gt;
+  &lt;div class="container"&gt;
+    &lt;div class="col-md-8 col-sm-10"&gt;
+      &lt;div class="caption cl-white home_two_slid"&gt;
+        &lt;h2&gt;Search Between More Then &lt;span class="theme-cl"&gt;50,000&lt;/span&gt; Open Jobs.&lt;/h2&gt;
+        &lt;p&gt;Trending Jobs Keywords: &lt;span class="trending_key"&gt;&lt;a href="#"&gt;Web Designer&lt;/a&gt;&lt;/span&gt; &lt;span class="trending_key"&gt;&lt;a href="#"&gt;Web Developer&lt;/a&gt;&lt;/span&gt; &lt;span class="trending_key"&gt;&lt;a href="#"&gt;IOS Developer&lt;/a&gt;&lt;/span&gt; &lt;span class="trending_key"&gt;&lt;a href="#"&gt;Android Developer&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;form&gt;
+        &lt;fieldset class="utf_home_form_one"&gt;
+          &lt;div class="col-md-4 col-sm-4 padd-0"&gt;
+            &lt;input type="text" class="form-control br-1" placeholder="Search Keywords..." /&gt;
+          &lt;/div&gt;
+          &lt;div class="col-md-3 col-sm-3 padd-0"&gt;
+            &lt;select class="wide form-control br-1"&gt;
+              &lt;option data-display="Location"&gt;All Country&lt;/option&gt;
+              &lt;option value="1"&gt;Afghanistan&lt;/option&gt;
+              &lt;option value="2"&gt;Albania&lt;/option&gt;
+              &lt;option value="3"&gt;Algeria&lt;/option&gt;
+	      &lt;option value="4"&gt;Brazil&lt;/option&gt;
+              &lt;option value="5"&gt;Burundi&lt;/option&gt;
+              &lt;option value="6"&gt;Bulgaria&lt;/option&gt;
+	      &lt;option value="7"&gt;Germany&lt;/option&gt;
+              &lt;option value="8"&gt;Grenada&lt;/option&gt;
+              &lt;option value="9"&gt;Guatemala&lt;/option&gt;
+              &lt;option value="10" disabled&gt;Iceland&lt;/option&gt;
+            &lt;/select&gt;
+          &lt;/div&gt;
+          &lt;div class="col-md-3 col-sm-3 padd-0"&gt;
+            &lt;select class="wide form-control"&gt;
+              &lt;option data-display="Category"&gt;Show All&lt;/option&gt;
+              &lt;option value="1"&gt;Software Developer&lt;/option&gt;
+              &lt;option value="2"&gt;Java Developer&lt;/option&gt;
+              &lt;option value="3"&gt;Software Engineer&lt;/option&gt;
+	      &lt;option value="4"&gt;Web Developer&lt;/option&gt;
+              &lt;option value="5"&gt;PHP Developer&lt;/option&gt;
+              &lt;option value="6"&gt;Python Developer&lt;/option&gt;
+	      &lt;option value="7"&gt;Front end Developer&lt;/option&gt;
+              &lt;option value="8"&gt;Associate Developer&lt;/option&gt;
+              &lt;option value="9"&gt;Back end Developer&lt;/option&gt;
+	      &lt;option value="10"&gt;XML Developer&lt;/option&gt;
+              &lt;option value="11"&gt;.NET Developer&lt;/option&gt;              
+	      &lt;option value="12" disabled&gt;Marketting Developer&lt;/option&gt;
+            &lt;/select&gt;
+          &lt;/div&gt;
+          &lt;div class="col-md-2 col-sm-2 padd-0 m-clear"&gt;
+            &lt;button type="submit" class="btn theme-btn cl-white seub-btn"&gt;Search&lt;/button&gt;
+          &lt;/div&gt;
+        &lt;/fieldset&gt;
+      &lt;/form&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+&lt;!-- ======================= End Banner ===================== --&gt; 
+
+<div class="preview_image">
+<img src="img/screen-1.png" alt="" />
+</div>
+
+&lt;!-- ================= Job start ========================= --&gt;
+&lt;section class="padd-top-80 padd-bot-80"&gt;
+  &lt;div class="container"&gt; 
+    &lt;ul class="nav nav-tabs nav-advance theme-bg" role="tablist"&gt;
+      &lt;li class="nav-item active"&gt; &lt;a class="nav-link" data-toggle="tab" href="#recent" role="tab"&gt; Latest Jobs&lt;/a&gt; &lt;/li&gt;
+      &lt;li class="nav-item"&gt; &lt;a class="nav-link" data-toggle="tab" href="#" role="tab"&gt; Recent Jobs&lt;/a&gt; &lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;div class="tab-content"&gt; 
+      &lt;div class="tab-pane fade in show active" id="recent" role="tabpanel"&gt;
+        &lt;div class="row"&gt; 
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type full-type"&gt;Full Time&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox" checked&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_1.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;Product Redesign&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;2708 Scenic Way, IL 62373&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type full-type"&gt;Full Time&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox"&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_2.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;New Product Mockup&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;2708 Scenic Way, IL 62373&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type part-type"&gt;Full Time&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox" checked&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_3.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;Custom Php Developer&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;3765 C Street, Worcester&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type part-type"&gt;Part Time&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox"&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_4.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;Wordpress Developer&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;2719 Duff Avenue, Winooski&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type internship-type"&gt;Internship&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox" checked&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_5.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;Web Maintenence&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;2708 Scenic Way, IL 62373&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type part-type"&gt;Part Time&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox"&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_6.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;Photoshop Designer&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;2865 Emma Street, Lubbock&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type full-type"&gt;Full Time&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox"&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_7.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;HTML5 & CSS3 Coder&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;2719 Burnside Avenue, Logan&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type part-type"&gt;Part Time&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox" checked&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_8.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;.Net Developer&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;3815 Forest Drive, Alexandria&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      
+      &lt;!-- Featured Job --&gt;
+      &lt;div class="tab-pane fade" id="featured" role="tabpanel"&gt;
+        &lt;div class="row"&gt; 
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type full-type"&gt;Full Time&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox"&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_6.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;.Net Developer&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;2708 Scenic Way, IL 62373&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type full-type"&gt;Full Time&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox"&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_4.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;Java Developer&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;2708 Scenic Way, IL 62373&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type part-type"&gt;Full Time&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox"&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_5.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;Web Maintenence&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;3765 C Street, Worcester&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type part-type"&gt;Part Time&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox"&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_1.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;Wordpress Developer&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;2719 Duff Avenue, Winooski&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type internship-type"&gt;Internship&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox"&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_7.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;Custom Php Developer&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;2708 Scenic Way, IL 62373&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type part-type"&gt;Part Time&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox"&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_8.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;New Product Mockup&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;2865 Emma Street, Lubbock&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type full-type"&gt;Full Time&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox"&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_3.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;Product Redesign&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;2719 Burnside Avenue, Logan&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          
+          &lt;!-- Single Job --&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;div class="utf_grid_job_widget_area"&gt; &lt;span class="job-type part-type"&gt;Part Time&lt;/span&gt;
+              &lt;div class="utf_job_like"&gt;
+                &lt;label class="toggler toggler-danger"&gt;
+                  &lt;input type="checkbox"&gt;
+                  &lt;i class="fa fa-heart"&gt;&lt;/i&gt; 
+		&lt;/label&gt;
+              &lt;/div&gt;
+              &lt;div class="u-content"&gt;
+                &lt;div class="avatar box-80"&gt; &lt;a href="employer-detail.html"&gt; &lt;img class="img-responsive" src="assets/img/company_logo_6.png" alt=""&gt; &lt;/a&gt; &lt;/div&gt;
+                &lt;h5&gt;&lt;a href="employer-detail.html"&gt;Front End Designer&lt;/a&gt;&lt;/h5&gt;
+                &lt;p class="text-muted"&gt;3815 Forest Drive, Alexandria&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class="utf_apply_job_btn_item"&gt; &lt;a href="job-detail.html" class="btn job-browse-btn btn-radius br-light"&gt;Apply Now&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="col-md-12 mrg-top-20 text-center"&gt;
+      &lt;a href="job-layout-one.html" class="btn theme-btn btn-m"&gt;Browse All Jobs&lt;/a&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+<div class="preview_image">
+<img src="img/screen-2.png" alt="" />
+</div>
+
+&lt;!-- ================= Category start ========================= --&gt;
+&lt;section class="utf_job_category_area"&gt;
+  &lt;div class="container"&gt;
+    &lt;div class="row"&gt;
+      &lt;div class="col-md-8 col-md-offset-2"&gt;
+        &lt;div class="heading"&gt;
+          &lt;h2&gt;Job Categories&lt;/h2&gt;  
+	  &lt;p&gt;Lorem Ipsum is simply dummy text printing and type setting industry Lorem Ipsum been industry standard dummy text ever since when unknown printer took a galley.&lt;/p&gt;	
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="row"&gt;
+	&lt;div class="col-md-12"&gt;
+	  &lt;div class="col-md-3 col-sm-6"&gt;
+	    &lt;a href="browse-job.html" title=""&gt;
+		&lt;div class="utf_category_box_area"&gt;
+		  &lt;div class="utf_category_desc"&gt;
+			&lt;div class="utf_category_icon"&gt; &lt;i class="icon-bargraph" aria-hidden="true"&gt;&lt;/i&gt; &lt;/div&gt;
+			&lt;div class="category-detail utf_category_desc_text"&gt; 
+			  &lt;h4&gt;Web & Software Dev&lt;/h4&gt;
+			  &lt;p&gt;122 Jobs&lt;/p&gt;	
+			&lt;/div&gt;
+		  &lt;/div&gt;			
+		&lt;/div&gt;
+	    &lt;/a&gt;
+	  &lt;/div&gt;
+	  &lt;div class="col-md-3 col-sm-6"&gt;
+	    &lt;a href="browse-job.html" title=""&gt;
+		&lt;div class="utf_category_box_area"&gt;
+		  &lt;div class="utf_category_desc"&gt;
+			&lt;div class="utf_category_icon"&gt; &lt;i class="icon-tools" aria-hidden="true"&gt;&lt;/i&gt; &lt;/div&gt;
+			&lt;div class="category-detail utf_category_desc_text"&gt; 
+			  &lt;h4&gt;Data Science & Analitycs&lt;/h4&gt;
+			  &lt;p&gt;155 Jobs&lt;/p&gt;
+			&lt;/div&gt;
+		  &lt;/div&gt;
+		&lt;/div&gt;
+	    &lt;/a&gt;
+	  &lt;/div&gt;
+	  &lt;div class="col-md-3 col-sm-6"&gt;
+	    &lt;a href="browse-job.html" title=""&gt;
+		&lt;div class="utf_category_box_area"&gt;
+		  &lt;div class="utf_category_desc"&gt;
+			&lt;div class="utf_category_icon"&gt; &lt;i class="ti-briefcase" aria-hidden="true"&gt;&lt;/i&gt; &lt;/div&gt;
+			&lt;div class="category-detail utf_category_desc_text"&gt;
+			  &lt;h4&gt;Accounting & Consulting&lt;/h4&gt;
+			  &lt;p&gt;300 Jobs&lt;/p&gt;
+			&lt;/div&gt;
+		  &lt;/div&gt;
+		&lt;/div&gt;
+	    &lt;/a&gt;
+	  &lt;/div&gt;
+	  &lt;div class="col-md-3 col-sm-6"&gt;
+	    &lt;a href="browse-job.html" title=""&gt;
+		&lt;div class="utf_category_box_area"&gt;
+		  &lt;div class="utf_category_desc"&gt;
+			&lt;div class="utf_category_icon"&gt; &lt;i class="ti-ruler-pencil" aria-hidden="true"&gt;&lt;/i&gt; &lt;/div&gt;
+			&lt;div class="category-detail utf_category_desc_text"&gt; 
+			  &lt;h4&gt;Writing & Translations&lt;/h4&gt;
+			  &lt;p&gt;80 Jobs&lt;/p&gt;
+			&lt;/div&gt;
+		  &lt;/div&gt;
+		&lt;/div&gt;
+	    &lt;/a&gt;
+	  &lt;/div&gt;
+	  &lt;div class="col-md-3 col-sm-6"&gt;
+	    &lt;a href="browse-job.html" title=""&gt;
+		&lt;div class="utf_category_box_area"&gt;
+		  &lt;div class="utf_category_desc"&gt;
+			&lt;div class="utf_category_icon"&gt; &lt;i class="icon-briefcase" aria-hidden="true"&gt;&lt;/i&gt; &lt;/div&gt;
+			&lt;div class="category-detail utf_category_desc_text"&gt; 
+			  &lt;h4&gt;Sales & Marketing&lt;/h4&gt;
+			  &lt;p&gt;120 Jobs&lt;/p&gt;
+			&lt;/div&gt;
+		  &lt;/div&gt;
+		&lt;/div&gt;
+	    &lt;/a&gt;
+	  &lt;/div&gt;
+	  &lt;div class="col-md-3 col-sm-6"&gt;
+	    &lt;a href="browse-job.html" title=""&gt;
+		&lt;div class="utf_category_box_area"&gt;
+		  &lt;div class="utf_category_desc"&gt;
+			&lt;div class="utf_category_icon"&gt; &lt;i class="icon-wine" aria-hidden="true"&gt;&lt;/i&gt; &lt;/div&gt;
+			&lt;div class="category-detail utf_category_desc_text"&gt;
+			  &lt;h4&gt;Graphics & Design&lt;/h4&gt;
+			  &lt;p&gt;78 Jobs&lt;/p&gt;
+			&lt;/div&gt;
+		  &lt;/div&gt;
+		&lt;/div&gt;
+	    &lt;/a&gt;
+	  &lt;/div&gt;
+	  &lt;div class="col-md-3 col-sm-6"&gt;
+	    &lt;a href="browse-job.html" title=""&gt;
+		&lt;div class="utf_category_box_area"&gt;
+		  &lt;div class="utf_category_desc"&gt;
+			&lt;div class="utf_category_icon"&gt; &lt;i class="ti-world" aria-hidden="true"&gt;&lt;/i&gt; &lt;/div&gt;
+			&lt;div class="category-detail utf_category_desc_text"&gt;
+			  &lt;h4&gt;Digital Marketing&lt;/h4&gt;
+			  &lt;p&gt;90 Jobs&lt;/p&gt;
+			&lt;/div&gt;
+		  &lt;/div&gt;
+		&lt;/div&gt;
+	    &lt;/a&gt;
+	  &lt;/div&gt;
+	  &lt;div class="col-md-3 col-sm-6"&gt;
+	    &lt;a href="browse-job.html" title=""&gt;
+		&lt;div class="utf_category_box_area"&gt;
+		  &lt;div class="utf_category_desc"&gt;
+			&lt;div class="utf_category_icon"&gt; &lt;i class="ti-desktop" aria-hidden="true"&gt;&lt;/i&gt; &lt;/div&gt;
+			&lt;div class="category-detail utf_category_desc_text"&gt; 
+			  &lt;h4&gt;Education & Training&lt;/h4&gt;
+			  &lt;p&gt;210 Jobs&lt;/p&gt;
+			&lt;/div&gt;
+		  &lt;/div&gt;
+		&lt;/div&gt;
+	    &lt;/a&gt;
+	  &lt;/div&gt;
+	  &lt;div class="col-md-12 mrg-top-20 text-center"&gt;
+		&lt;a href="browse-category.html" class="btn theme-btn btn-m"&gt;View All Category&lt;/a&gt;
+	  &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/section&gt; 
+
+<div class="preview_image">
+<img src="img/screen-3.png" alt="" />
+</div>
+</pre><br>
+<p>For more information, please visit <a href="https://getbootstrap.com/docs/3.4/css/" target="_blank">http://getbootstrap.com/css/#grid</a></p>
+</div>
+</div>
+
+<div class="col-md-12" id="Magnific_Popup">
+	<div class="margin-bottom-60">
+	  <h3>Modal Popup :-</h3>
+	  <pre>&lt;!-- Signup Code --&gt;
+&lt;div class="modal fade" id="signin" tabindex="-1" role="dialog" aria-labelledby="myModalLabel1" aria-hidden="true"&gt;
+  &lt;div class="modal-dialog"&gt;
+    &lt;div class="modal-content" id="myModalLabel1"&gt;
+      &lt;div class="modal-body"&gt;
+        &lt;!-- Nav tabs --&gt;
+        &lt;ul class="nav nav-tabs nav-advance theme-bg" role="tablist"&gt;
+          &lt;li class="nav-item active"&gt; &lt;a class="nav-link" data-toggle="tab" href="#employer" role="tab"&gt; &lt;i class="ti-user"&gt;&lt;/i&gt; Job Seeker&lt;/a&gt; &lt;/li&gt;
+          &lt;li class="nav-item"&gt; &lt;a class="nav-link" data-toggle="tab" href="#candidate" role="tab"&gt; &lt;i class="ti-user"&gt;&lt;/i&gt; Job Provider&lt;/a&gt; &lt;/li&gt;
+        &lt;/ul&gt;
+        &lt;!-- Nav tabs --&gt; 
+        &lt;!-- Tab panels --&gt;
+        &lt;div class="tab-content"&gt; 
+          &lt;!-- Employer Panel 1--&gt;
+          &lt;div class="tab-pane fade in show active" id="employer" role="tabpanel"&gt;
+            &lt;form&gt;
+              &lt;div class="form-group"&gt;
+                &lt;input type="text" class="form-control" placeholder="Email Address"&gt;
+              &lt;/div&gt;
+              &lt;div class="form-group"&gt;
+                &lt;input type="password" class="form-control" placeholder="Password"&gt;
+              &lt;/div&gt;
+              &lt;div class="form-group"&gt; &lt;span class="custom-checkbox"&gt;
+                &lt;input type="checkbox" id="4"&gt;
+                &lt;label for="4"&gt;&lt;/label&gt;
+                Remember Me &lt;/span&gt; &lt;a href="#" title="Forget" class="fl-right"&gt;Forgot Password?&lt;/a&gt; 
+	     &lt;/div&gt;
+              &lt;div class="form-group text-center"&gt;
+                &lt;button type="button" class="btn theme-btn full-width btn-m"&gt;LogIn&lt;/button&gt;
+              &lt;/div&gt;
+            &lt;/form&gt;
+	   &lt;div class="log-option"&gt;&lt;span&gt;OR&lt;/span&gt;&lt;/div&gt;
+	    &lt;div class="row"&gt;
+              &lt;div class="col-md-6"&gt; &lt;a href="#" title="" class="fb-log-btn log-btn"&gt;&lt;i class="fa fa-facebook"&gt;&lt;/i&gt; Facebook&lt;/a&gt; &lt;/div&gt;
+              &lt;div class="col-md-6"&gt; &lt;a href="#" title="" class="gplus-log-btn log-btn"&gt;&lt;i class="fa fa-google"&gt;&lt;/i&gt; Google&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+          &lt;!--/.Panel 1--&gt; 
+          
+          &lt;!-- Candidate Panel 2--&gt;
+          &lt;div class="tab-pane fade" id="candidate" role="tabpanel"&gt;
+            &lt;form&gt;
+              &lt;div class="form-group"&gt;
+                &lt;input type="text" class="form-control" placeholder="Email Address"&gt;
+              &lt;/div&gt;
+              &lt;div class="form-group"&gt;
+                &lt;input type="password" class="form-control" placeholder="Password"&gt;
+              &lt;/div&gt;
+              &lt;div class="form-group"&gt; &lt;span class="custom-checkbox"&gt;
+                &lt;input type="checkbox" id="44"&gt;
+                &lt;label for="44"&gt;&lt;/label&gt;
+                Remember Me &lt;/span&gt; &lt;a href="#" title="Forget" class="fl-right"&gt;Forgot Password?&lt;/a&gt; 
+	     &lt;/div&gt;
+              &lt;div class="form-group text-center"&gt;
+                &lt;button type="button" class="btn theme-btn full-width btn-m"&gt;LogIn&lt;/button&gt;
+              &lt;/div&gt;
+            &lt;/form&gt;
+	   &lt;div class="log-option"&gt;&lt;span&gt;OR&lt;/span&gt;&lt;/div&gt;
+	    &lt;div class="row"&gt;
+              &lt;div class="col-md-6"&gt; &lt;a href="#" title="" class="fb-log-btn log-btn"&gt;&lt;i class="fa fa-facebook"&gt;&lt;/i&gt; Facebook&lt;/a&gt; &lt;/div&gt;
+              &lt;div class="col-md-6"&gt; &lt;a href="#" title="" class="gplus-log-btn log-btn"&gt;&lt;i class="fa fa-google"&gt;&lt;/i&gt; Google&lt;/a&gt; &lt;/div&gt;
+            &lt;/div&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+        &lt;!-- Tab panels --&gt; 
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+<div class="preview_image">
+<img src="img/screen-4.png" alt="" />
+</div>
+</pre>
+	</div>
+</div>
+      
+<div class="col-md-12" id="Footer_Structure">
+	<div class="margin-bottom-60">
+	<h3>Footer Structure :-</h3>
+<pre>
+&lt;!-- ================= footer start ========================= --&gt;
+&lt;footer class="footer"&gt;
+  &lt;div class="container"&gt; 
+    &lt;div class="row"&gt;
+	  &lt;div class="col-md-3 col-sm-4"&gt;
+        &lt;a href="index.html"&gt;&lt;img class="footer-logo" src="assets/img/logo.png" alt=""&gt;&lt;/a&gt;
+        &lt;p&gt;Lorem Ipsum is simply dummy text of printing and type setting industry. Lorem Ipsum been industry standard dummy text ever since.&lt;/p&gt;
+        &lt;!-- Social Box --&gt;
+        &lt;div class="f-social-box"&gt;
+          &lt;ul&gt;
+            &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-facebook facebook-cl"&gt;&lt;/i&gt;&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-google google-plus-cl"&gt;&lt;/i&gt;&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-twitter twitter-cl"&gt;&lt;/i&gt;&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-instagram instagram-cl"&gt;&lt;/i&gt;&lt;/a&gt;&lt;/li&gt;
+          &lt;/ul&gt;
+        &lt;/div&gt;        
+      &lt;/div&gt;	
+      &lt;div class="col-md-9 col-sm-8"&gt;
+        &lt;div class="row"&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;h4&gt;Job Categories&lt;/h4&gt;
+            &lt;ul&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Work from Home&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Internship Job&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Freelancer Job&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Part Time Job&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Full Time Job&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+          &lt;/div&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;h4&gt;Job Type&lt;/h4&gt;
+            &lt;ul&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Create Account&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Career Counseling&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; My Oficiona&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; FAQ&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Report a Problem&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+          &lt;/div&gt;
+          &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;h4&gt;Resources&lt;/h4&gt;
+            &lt;ul&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; My Account&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Support&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; How It Works&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Underwriting&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Employers&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+          &lt;/div&gt;
+		  &lt;div class="col-md-3 col-sm-6"&gt;
+            &lt;h4&gt;Quick Links&lt;/h4&gt;
+            &lt;ul&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Jobs Listing&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; About Us&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Contact Us&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Privacy Policy&lt;/a&gt;&lt;/li&gt;
+              &lt;li&gt;&lt;a href="#"&gt;&lt;i class="fa fa-angle-double-right"&gt;&lt;/i&gt; Term & Condition&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;      
+    &lt;/div&gt;
+    &lt;div class="row"&gt;
+      &lt;div class="col-md-12"&gt;
+        &lt;div class="copyright text-center"&gt;
+          &lt;p&gt;Copyright © 2021 All Rights Reserved.&lt;/p&gt;		  
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/footer&gt;
+
+<div class="preview_image">
+<img src="img/footer.png" alt="" />
+</div>
+</pre>
+</div>
+</div>
+      <div class="col-md-12" id="JScript">
+        <div class="margin-bottom-60">
+          <h3>Javascript Intialization :-</h3>
+          <p>Core javascript initialization implemented in thorugh object as shown below. This approach enables an easy modular implementation to initialize jquery plugins and other application logics.</p>
+          <p>You can call any of the available functions by objects.</p><br>
+          <pre>
+&lt;!-- Jquery js--&gt; 
+&lt;script src="<span style="color: #e6033c;">assets/js/jquery.min.js</span>"&gt;&lt;/script&gt; 
+&lt;script src="<span style="color: #e6033c;">assets/plugins/bootstrap/js/bootstrap.min.js</span>"&gt;&lt;/script&gt; 
+&lt;script src="<span style="color: #e6033c;">assets/plugins/bootstrap/js/bootsnav.js</span>"&gt;&lt;/script&gt; 
+&lt;script src="<span style="color: #e6033c;">assets/js/viewportchecker.js</span>"&gt;&lt;/script&gt; 
+&lt;script src="<span style="color: #e6033c;">assets/js/slick.js</span>"&gt;&lt;/script&gt; 
+&lt;script src="<span style="color: #e6033c;">assets/plugins/bootstrap/js/wysihtml5-0.3.0.js</span>"&gt;&lt;/script&gt; 
+&lt;script src="<span style="color: #e6033c;">assets/plugins/bootstrap/js/bootstrap-wysihtml5.js</span>"&gt;&lt;/script&gt; 
+&lt;script src="<span style="color: #e6033c;">assets/plugins/aos-master/aos.js</span>"&gt;&lt;/script&gt; 
+&lt;script src="<span style="color: #e6033c;">assets/plugins/nice-select/js/jquery.nice-select.min.js</span>"&gt;&lt;/script&gt; 
+&lt;script src="<span style="color: #e6033c;">assets/js/custom.js</span>"&gt;&lt;/script&gt;
+</pre>
+        </div>
+      </div>
+	  
+	  <div class="col-md-12" id="Source_Credits">
+	<div class="margin-bottom-60">
+	  <h3>Source Credits :-</h3>
+	  <p>Once again, thank you so much for purchasing this theme. As I said at the beginning, I'd be glad to help you if you have any questions relating to this theme. No guarantees, but I'll do my best to assist.</p><br>
+	  <p>If you have a more general question relating to the themes on ThemeForest, basic HTML/CSS/JavaScript related questions, you might consider visiting the forums and asking your question in the "Item Discussion" section.</p>	  
+	  <p style="text-align:right">Best Regards<br>Escort</p>
+	</div>
+</div>
+      
+    </div>
+    <br />
+  </div>
+</div>
+</div>
+<!-- JavaScript --> 
+<script type='text/JavaScript' src="js/jquery-1.11.1.min.js"></script> 
+<script type='text/JavaScript' src="js/bootstrap.min.js"></script> 
+<script type='text/JavaScript' src="js/common.js"></script> 
+
+<!-- Custom JavaScript for the Menu Toggle --> 
+<script>
+    $(document).ready(function() {
+        DocMaster.treeMenu();
+        DocMaster.sideToggle();
+        DocMaster.scrollToElement();
+    });
+    </script>
+</body>
+</html>
